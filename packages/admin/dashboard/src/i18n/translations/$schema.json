@@ -329,6 +329,9 @@
         "numberOfKeys_other": {
           "type": "string"
         },
+        "expand": {
+          "type": "string"
+        },
         "drawer": {
           "type": "object",
           "properties": {
@@ -358,7 +361,7 @@
           "additionalProperties": false
         }
       },
-      "required": ["header", "drawer"],
+      "required": ["header", "expand", "drawer"],
       "additionalProperties": false
     },
     "metadata": {
@@ -1095,9 +1098,12 @@
                 },
                 "description": {
                   "type": "string"
+                },
+                "toggleSidebar": {
+                  "type": "string"
                 }
               },
-              "required": ["title", "description"],
+              "required": ["title", "description", "toggleSidebar"],
               "additionalProperties": false
             },
             "common": {

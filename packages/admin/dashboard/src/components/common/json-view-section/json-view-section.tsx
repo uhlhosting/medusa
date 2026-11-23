@@ -42,6 +42,7 @@ export const JsonViewSection = ({ data, title }: JsonViewSectionProps) => {
             size="small"
             variant="transparent"
             className="text-ui-fg-muted hover:text-ui-fg-subtle"
+            aria-label={t("json.expand")}
           >
             <ArrowUpRightOnBox />
           </IconButton>

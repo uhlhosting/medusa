@@ -74,6 +74,7 @@
     "header": "JSON",
     "numberOfKeys_one": "{{count}} key",
     "numberOfKeys_other": "{{count}} keys",
+    "expand": "Expand JSON",
     "drawer": {
       "header_one": "JSON <0>· {{count}} key</0>",
       "header_other": "JSON <0>· {{count}} keys</0>",
@@ -266,7 +267,8 @@
     "nav": {
       "accessibility": {
         "title": "Navigation",
-        "description": "Navigation menu for the dashboard."
+        "description": "Navigation menu for the dashboard.",
+        "toggleSidebar": "Toggle sidebar"
       },
       "common": {
         "extensions": "Extensions"
