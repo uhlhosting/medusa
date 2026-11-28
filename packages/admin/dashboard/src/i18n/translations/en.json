@@ -74,7 +74,7 @@
     "header": "JSON",
     "numberOfKeys_one": "{{count}} key",
     "numberOfKeys_other": "{{count}} keys",
-    "expand": "Expand JSON",
+    "expand": "Expand {{title}}",
     "drawer": {
       "header_one": "JSON <0>· {{count}} key</0>",
       "header_other": "JSON <0>· {{count}} keys</0>",
